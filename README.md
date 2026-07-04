@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi 👋 I'm Muhamed Wael
 
-<!--
-**mmuhamedwaell-dot/mmuhamedwaell-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior System Administrator & DevOps Engineer
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Windows Server 2019
+- Active Directory
+- DNS
+- DHCP
+- Group Policy
+- Linux Administration
+- Docker
+- Kubernetes
+- Python
+- Networking (CCNA)
+
+## Skills
+
+### Operating Systems
+- Windows Server
+- Ubuntu
+- CentOS
+
+### Virtualization
+- VMware Workstation
+
+### Networking
+- VLAN
+- Routing
+- Switching
+- TCP/IP
+- DNS
+- DHCP
+
+### DevOps
+- Docker
+- Kubernetes
+- Git
+- GitHub
+
+## Projects
+
+- Active Directory Lab
+- Domain Controller Deployment
+- DNS & DHCP Configuration
+- Docker Lab
+- Kubernetes Cluster
+- Linux Administration Lab
+
+## Contact
+
+LinkedIn:
+https://linkedin.com/in/......
+
+Email:
+modewael5@gmail.com
